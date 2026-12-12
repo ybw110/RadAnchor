@@ -1,0 +1,120 @@
+{
+  "run_tag": "P1_all_weather__divalign_6ch__MNv3__seed42",
+  "protocol": "P1_all_weather",
+  "model": "divalign_6ch",
+  "category": "external_baseline",
+  "backbone": "MNv3",
+  "seed": 42,
+  "train_params_M": 6.285,
+  "deploy_params_M": 6.285,
+  "best_epoch": 30,
+  "best_val_mAP50": 84.81,
+  "total_minutes": 114.89,
+  "config": {
+    "epochs": 30,
+    "batch_size": 64,
+    "img_h": 384,
+    "img_w": 640,
+    "lr": 0.0014,
+    "lr_disc": 0.0007,
+    "lr_ei": 0.0014,
+    "weight_decay": 0.0001,
+    "grad_clip": 10.0,
+    "ei_warmup_epochs": 3,
+    "pc_warmup_epochs": 2,
+    "grl_lambda_max": 0.05,
+    "loss_w_adv": 0.1,
+    "loss_w_cons": 0.2,
+    "loss_w_pc": 0.4,
+    "loss_w_anc": 0.1,
+    "blackout_prob": 0.15,
+    "blackout_mode": "input",
+    "anchor_on_blackout": true,
+    "proto_apply_prob": 0.55,
+    "eiil_warmup_epochs": 5,
+    "eiil_reweight": 2.5,
+    "sdgod_distill_w": 0.25,
+    "eval_every": 5,
+    "conf_thresh": 0.05,
+    "nms_iou": 0.5,
+    "probe_max_samples": 1600,
+    "seed": 42
+  },
+  "final_expert_usage": "[0.0, 0.0, 0.0, 0.0, 0.0]",
+  "eval": {
+    "val": {
+      "mAP50_95": 56.61,
+      "mAP50": 84.81,
+      "mAP75": 60.31,
+      "AR50_95": 60.96,
+      "AP_S50": 50.46,
+      "BSR50": 85.23,
+      "NonBSR50": 95.38,
+      "num_gt_total": 40517,
+      "num_bs_gt": 14596,
+      "AP50_pier": 90.32,
+      "AP50_buoy": 81.94,
+      "AP50_sailor": 79.83,
+      "AP50_ship": 94.75,
+      "AP50_boat": 90.18,
+      "AP50_vessel": 95.64,
+      "AP50_kayak": 60.97
+    },
+    "test": {
+      "mAP50_95": 56.22,
+      "mAP50": 84.54,
+      "mAP75": 60.46,
+      "AR50_95": 60.21,
+      "AP_S50": 48.38,
+      "BSR50": 85.26,
+      "NonBSR50": 95.2,
+      "num_gt_total": 20380,
+      "num_bs_gt": 7397,
+      "AP50_pier": 90.28,
+      "AP50_buoy": 80.14,
+      "AP50_sailor": 80.94,
+      "AP50_ship": 94.68,
+      "AP50_boat": 91.09,
+      "AP50_vessel": 95.67,
+      "AP50_kayak": 58.98,
+      "conditions": {
+        "rainy": {
+          "mAP50_95": 66.01,
+          "mAP50": 92.16,
+          "BSR50": 89.06,
+          "num_gt": 4557
+        },
+        "overcast": {
+          "mAP50_95": 21.51,
+          "mAP50": 35.25,
+          "BSR50": 92.1,
+          "num_gt": 1126
+        },
+        "snowy": {
+          "mAP50_95": 41.64,
+          "mAP50": 49.01,
+          "BSR50": 90.91,
+          "num_gt": 76
+        },
+        "dim_night": {
+          "mAP50_95": 41.9,
+          "mAP50": 71.92,
+          "BSR50": 87.48,
+          "num_gt": 3066
+        },
+        "on_bridge": {
+          "mAP50_95": 34.9,
+          "mAP50": 57.45,
+          "BSR50": 78.25,
+          "num_gt": 1067
+        },
+        "river": {
+          "mAP50_95": 46.83,
+          "mAP50": 71.47,
+          "BSR50": 86.18,
+          "num_gt": 12244
+        }
+      }
+    }
+  }
+}

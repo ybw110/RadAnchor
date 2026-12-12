@@ -1,0 +1,142 @@
+{
+  "cpu": "Intel Core i5-12400F",
+  "cpu_threads": 6,
+  "low_power_gpu": "NVIDIA GeForce GT 1030",
+  "low_power_gpu_tdp_w": 30,
+  "resolution": "640x384",
+  "protocol": "Interleaved 5-round median (BS=1 FP32, torch.inference_mode)",
+  "entries": [
+    {
+      "backbone": "MNv3",
+      "model": "yolox_rgb",
+      "display_name": "YOLOX (RGB)",
+      "deploy_params_M": 6.16,
+      "gpu_bs1_fp32_ms": 114.8,
+      "gpu_bs1_fp32_fps": 8.71,
+      "gpu_ms_range": 32.5,
+      "cpu_bs1_fp32_ms": 466.83,
+      "cpu_bs1_fp32_fps": 2.14
+    },
+    {
+      "backbone": "MNv3",
+      "model": "achelous_3ch",
+      "display_name": "Achelous (3-Ch)",
+      "deploy_params_M": 6.285,
+      "gpu_bs1_fp32_ms": 120.42,
+      "gpu_bs1_fp32_fps": 8.3,
+      "gpu_ms_range": 20.18,
+      "cpu_bs1_fp32_ms": 512.86,
+      "cpu_bs1_fp32_fps": 1.95
+    },
+    {
+      "backbone": "MNv3",
+      "model": "base_early_concat_6ch",
+      "display_name": "Base (6-Ch)",
+      "deploy_params_M": 6.285,
+      "gpu_bs1_fp32_ms": 119.37,
+      "gpu_bs1_fp32_fps": 8.38,
+      "gpu_ms_range": 6.89,
+      "cpu_bs1_fp32_ms": 522.53,
+      "cpu_bs1_fp32_fps": 1.91
+    },
+    {
+      "backbone": "MNv3",
+      "model": "radanchor_ours",
+      "display_name": "RadAnchor (Ours)",
+      "deploy_params_M": 6.285,
+      "gpu_bs1_fp32_ms": 120.61,
+      "gpu_bs1_fp32_fps": 8.29,
+      "gpu_ms_range": 42.19,
+      "cpu_bs1_fp32_ms": 520.49,
+      "cpu_bs1_fp32_fps": 1.92
+    },
+    {
+      "backbone": "MNv3",
+      "model": "saf_fcos_6ch",
+      "display_name": "SAF-FCOS",
+      "deploy_params_M": 6.339,
+      "gpu_bs1_fp32_ms": 123.64,
+      "gpu_bs1_fp32_fps": 8.09,
+      "gpu_ms_range": 78.63,
+      "cpu_bs1_fp32_ms": 557.74,
+      "cpu_bs1_fp32_fps": 1.79
+    },
+    {
+      "backbone": "MNv3",
+      "model": "cross_attn_6ch",
+      "display_name": "MHCA-Fuse (P3-P5)",
+      "deploy_params_M": 6.378,
+      "gpu_bs1_fp32_ms": 125.02,
+      "gpu_bs1_fp32_fps": 8.0,
+      "gpu_ms_range": 27.27,
+      "cpu_bs1_fp32_ms": 570.06,
+      "cpu_bs1_fp32_fps": 1.75
+    },
+    {
+      "backbone": "R18",
+      "model": "yolox_rgb",
+      "display_name": "YOLOX (RGB)",
+      "deploy_params_M": 16.584,
+      "gpu_bs1_fp32_ms": 185.64,
+      "gpu_bs1_fp32_fps": 5.39,
+      "gpu_ms_range": 7.32,
+      "cpu_bs1_fp32_ms": 808.75,
+      "cpu_bs1_fp32_fps": 1.24
+    },
+    {
+      "backbone": "R18",
+      "model": "achelous_3ch",
+      "display_name": "Achelous (3-Ch)",
+      "deploy_params_M": 16.843,
+      "gpu_bs1_fp32_ms": 209.85,
+      "gpu_bs1_fp32_fps": 4.77,
+      "gpu_ms_range": 29.87,
+      "cpu_bs1_fp32_ms": 877.64,
+      "cpu_bs1_fp32_fps": 1.14
+    },
+    {
+      "backbone": "R18",
+      "model": "base_early_concat_6ch",
+      "display_name": "Base (6-Ch)",
+      "deploy_params_M": 16.844,
+      "gpu_bs1_fp32_ms": 196.2,
+      "gpu_bs1_fp32_fps": 5.1,
+      "gpu_ms_range": 16.94,
+      "cpu_bs1_fp32_ms": 879.43,
+      "cpu_bs1_fp32_fps": 1.14
+    },
+    {
+      "backbone": "R18",
+      "model": "radanchor_ours",
+      "display_name": "RadAnchor (Ours)",
+      "deploy_params_M": 16.844,
+      "gpu_bs1_fp32_ms": 198.59,
+      "gpu_bs1_fp32_fps": 5.04,
+      "gpu_ms_range": 10.6,
+      "cpu_bs1_fp32_ms": 883.24,
+      "cpu_bs1_fp32_fps": 1.13
+    },
+    {
+      "backbone": "R18",
+      "model": "saf_fcos_6ch",
+      "display_name": "SAF-FCOS",
+      "deploy_params_M": 16.956,
+      "gpu_bs1_fp32_ms": 210.63,
+      "gpu_bs1_fp32_fps": 4.75,
+      "gpu_ms_range": 12.25,
+      "cpu_bs1_fp32_ms": 906.18,
+      "cpu_bs1_fp32_fps": 1.1
+    },
+    {
+      "backbone": "R18",
+      "model": "cross_attn_6ch",
+      "display_name": "MHCA-Fuse (P3-P5)",
+      "deploy_params_M": 17.042,
+      "gpu_bs1_fp32_ms": 210.31,
+      "gpu_bs1_fp32_fps": 4.75,
+      "gpu_ms_range": 15.16,
+      "cpu_bs1_fp32_ms": 925.47,
+      "cpu_bs1_fp32_fps": 1.08
+    }
+  ]
+}

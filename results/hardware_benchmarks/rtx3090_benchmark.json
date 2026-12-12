@@ -1,0 +1,114 @@
+{
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "resolution": "640x384",
+  "entries": [
+    {
+      "backbone": "MNv3",
+      "model": "yolox_rgb",
+      "display_name": "YOLOX (RGB)",
+      "deploy_params_M": 6.16,
+      "bs1_fp32_ms": 12.45,
+      "bs1_fp32_fps": 80.3,
+      "bs16_fp16_fps": 1013.8
+    },
+    {
+      "backbone": "MNv3",
+      "model": "achelous_3ch",
+      "display_name": "Achelous (3-Ch)",
+      "deploy_params_M": 6.285,
+      "bs1_fp32_ms": 14.45,
+      "bs1_fp32_fps": 69.2,
+      "bs16_fp16_fps": 908.2
+    },
+    {
+      "backbone": "MNv3",
+      "model": "base_early_concat_6ch",
+      "display_name": "Base (6-Ch)",
+      "deploy_params_M": 6.285,
+      "bs1_fp32_ms": 14.6,
+      "bs1_fp32_fps": 68.5,
+      "bs16_fp16_fps": 883.0
+    },
+    {
+      "backbone": "MNv3",
+      "model": "radanchor_ours",
+      "display_name": "RadAnchor (Ours)",
+      "deploy_params_M": 6.285,
+      "bs1_fp32_ms": 14.49,
+      "bs1_fp32_fps": 69.0,
+      "bs16_fp16_fps": 915.1
+    },
+    {
+      "backbone": "MNv3",
+      "model": "saf_fcos_6ch",
+      "display_name": "SAF-FCOS",
+      "deploy_params_M": 6.339,
+      "bs1_fp32_ms": 15.45,
+      "bs1_fp32_fps": 64.7,
+      "bs16_fp16_fps": 858.6
+    },
+    {
+      "backbone": "MNv3",
+      "model": "cross_attn_6ch",
+      "display_name": "MHCA-Fuse (P3-P5)",
+      "deploy_params_M": 6.378,
+      "bs1_fp32_ms": 15.25,
+      "bs1_fp32_fps": 65.6,
+      "bs16_fp16_fps": 842.7
+    },
+    {
+      "backbone": "R18",
+      "model": "yolox_rgb",
+      "display_name": "YOLOX (RGB)",
+      "deploy_params_M": 16.584,
+      "bs1_fp32_ms": 8.08,
+      "bs1_fp32_fps": 123.8,
+      "bs16_fp16_fps": 731.3
+    },
+    {
+      "backbone": "R18",
+      "model": "achelous_3ch",
+      "display_name": "Achelous (3-Ch)",
+      "deploy_params_M": 16.843,
+      "bs1_fp32_ms": 10.27,
+      "bs1_fp32_fps": 97.4,
+      "bs16_fp16_fps": 651.7
+    },
+    {
+      "backbone": "R18",
+      "model": "base_early_concat_6ch",
+      "display_name": "Base (6-Ch)",
+      "deploy_params_M": 16.844,
+      "bs1_fp32_ms": 10.36,
+      "bs1_fp32_fps": 96.5,
+      "bs16_fp16_fps": 627.4
+    },
+    {
+      "backbone": "R18",
+      "model": "radanchor_ours",
+      "display_name": "RadAnchor (Ours)",
+      "deploy_params_M": 16.844,
+      "bs1_fp32_ms": 10.22,
+      "bs1_fp32_fps": 97.8,
+      "bs16_fp16_fps": 618.8
+    },
+    {
+      "backbone": "R18",
+      "model": "saf_fcos_6ch",
+      "display_name": "SAF-FCOS",
+      "deploy_params_M": 16.956,
+      "bs1_fp32_ms": 11.4,
+      "bs1_fp32_fps": 87.7,
+      "bs16_fp16_fps": 590.7
+    },
+    {
+      "backbone": "R18",
+      "model": "cross_attn_6ch",
+      "display_name": "MHCA-Fuse (P3-P5)",
+      "deploy_params_M": 17.042,
+      "bs1_fp32_ms": 11.89,
+      "bs1_fp32_fps": 84.1,
+      "bs16_fp16_fps": 593.5
+    }
+  ]
+}

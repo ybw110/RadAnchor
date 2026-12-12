@@ -1,0 +1,42 @@
+# Model weights & checkpoints (strictly excluded from repository)
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.safetensors
+*.onnx
+*.engine
+*.trt
+*.weights
+weights/
+checkpoints/
+
+# Raw datasets & binary caches
+data/
+datasets/
+*.zip
+*.tar
+*.tar.gz
+*.h5
+*.hdf5
+*.npy
+*.npz
+*.pcd
+
+# Python & IDE caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Training logs & temporary outputs
+logs/
+outputs/
+tmp/
+*.log

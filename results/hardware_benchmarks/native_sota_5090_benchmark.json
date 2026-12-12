@@ -1,0 +1,80 @@
+{
+  "gpu": "NVIDIA GeForce RTX 5090",
+  "gpu_index": 1,
+  "resolution": "640x384",
+  "protocol": "BS=1 FP32, torch.inference_mode(), 3 interleaved rounds (median), warmup=25/10, iters=100 (identical to rtx5090_benchmark.json / Table S16)",
+  "entries": [
+    {
+      "model": "native_achelous_s2",
+      "display_name": "Achelous3T-S2 (Official, 3-Ch)",
+      "params_M": 5.297,
+      "rtx5090_bs1_fp32_ms": 20.63,
+      "rtx5090_bs1_fp32_fps": 48.5,
+      "rounds_ms": [
+        20.5,
+        20.63,
+        20.77
+      ]
+    },
+    {
+      "model": "native_fcos_r50",
+      "display_name": "FCOS-ResNet50-FPN (RGB)",
+      "params_M": 32.131,
+      "rtx5090_bs1_fp32_ms": 16.09,
+      "rtx5090_bs1_fp32_fps": 62.2,
+      "rounds_ms": [
+        16.2,
+        16.06,
+        16.09
+      ]
+    },
+    {
+      "model": "native_yolo11s_rgb",
+      "display_name": "YOLOv11-s (Official, RGB)",
+      "params_M": 9.431,
+      "rtx5090_bs1_fp32_ms": 9.73,
+      "rtx5090_bs1_fp32_fps": 102.8,
+      "rounds_ms": [
+        9.76,
+        9.73,
+        9.52
+      ]
+    },
+    {
+      "model": "native_yolo11s_6ch",
+      "display_name": "YOLOv11-s + 6-Ch / + RadAnchor (Identical Graph)",
+      "params_M": 9.432,
+      "rtx5090_bs1_fp32_ms": 9.48,
+      "rtx5090_bs1_fp32_fps": 105.5,
+      "rounds_ms": [
+        9.59,
+        9.48,
+        9.41
+      ]
+    },
+    {
+      "model": "radanchor_mnv3",
+      "display_name": "RadAnchor-MNv3 (Deployed Core)",
+      "params_M": 6.285,
+      "rtx5090_bs1_fp32_ms": 9.25,
+      "rtx5090_bs1_fp32_fps": 108.1,
+      "rounds_ms": [
+        9.41,
+        9.23,
+        9.25
+      ]
+    },
+    {
+      "model": "radanchor_r18",
+      "display_name": "RadAnchor-R18 (Deployed Core)",
+      "params_M": 16.844,
+      "rtx5090_bs1_fp32_ms": 6.94,
+      "rtx5090_bs1_fp32_fps": 144.1,
+      "rounds_ms": [
+        7.0,
+        6.94,
+        6.89
+      ]
+    }
+  ]
+}

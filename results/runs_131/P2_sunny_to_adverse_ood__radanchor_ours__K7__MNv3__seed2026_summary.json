@@ -1,0 +1,132 @@
+{
+  "run_tag": "P2_sunny_to_adverse_ood__radanchor_ours__K7__MNv3__seed2026",
+  "protocol": "P2_sunny_to_adverse_ood",
+  "model": "radanchor_ours",
+  "category": "ours",
+  "backbone": "MNv3",
+  "seed": 2026,
+  "train_params_M": 6.463,
+  "deploy_params_M": 6.285,
+  "best_epoch": 30,
+  "best_val_mAP50": 84.25,
+  "total_minutes": 53.51,
+  "config": {
+    "epochs": 30,
+    "batch_size": 64,
+    "img_h": 384,
+    "img_w": 640,
+    "lr": 0.0014,
+    "lr_disc": 0.0007,
+    "lr_ei": 0.0014,
+    "weight_decay": 0.0001,
+    "grad_clip": 10.0,
+    "ei_warmup_epochs": 3,
+    "pc_warmup_epochs": 2,
+    "grl_lambda_max": 0.05,
+    "loss_w_adv": 0.1,
+    "loss_w_cons": 0.2,
+    "loss_w_pc": 0.4,
+    "loss_w_anc": 0.1,
+    "blackout_prob": 0.15,
+    "blackout_mode": "input",
+    "anchor_on_blackout": true,
+    "proto_apply_prob": 0.55,
+    "eiil_warmup_epochs": 5,
+    "eiil_reweight": 2.5,
+    "sdgod_distill_w": 0.25,
+    "eval_every": 5,
+    "conf_thresh": 0.05,
+    "nms_iou": 0.5,
+    "probe_max_samples": 1600,
+    "seed": 2026
+  },
+  "final_expert_usage": "[0.1772, 0.1236, 0.1297, 0.1513, 0.1483, 0.1154, 0.1544]",
+  "eval": {
+    "val": {
+      "mAP50_95": 56.36,
+      "mAP50": 84.25,
+      "mAP75": 60.41,
+      "AR50_95": 60.45,
+      "AP_S50": 47.43,
+      "BSR50": 81.8,
+      "NonBSR50": 96.38,
+      "num_gt_total": 25477,
+      "num_bs_gt": 9249,
+      "AP50_pier": 88.37,
+      "AP50_buoy": 86.83,
+      "AP50_sailor": 76.49,
+      "AP50_ship": 94.61,
+      "AP50_boat": 90.06,
+      "AP50_vessel": 94.68,
+      "AP50_kayak": 58.73
+    },
+    "test_id": {
+      "mAP50_95": 55.47,
+      "mAP50": 84.09,
+      "mAP75": 58.87,
+      "AR50_95": 59.46,
+      "AP_S50": 46.38,
+      "BSR50": 82.75,
+      "NonBSR50": 95.84,
+      "num_gt_total": 12812,
+      "num_bs_gt": 4591,
+      "AP50_pier": 88.43,
+      "AP50_buoy": 85.77,
+      "AP50_sailor": 75.43,
+      "AP50_ship": 94.59,
+      "AP50_boat": 91.89,
+      "AP50_vessel": 95.61,
+      "AP50_kayak": 56.89
+    },
+    "test_ood": {
+      "mAP50_95": 17.72,
+      "mAP50": 32.29,
+      "mAP75": 16.98,
+      "AR50_95": 20.84,
+      "AP_S50": 6.37,
+      "BSR50": 28.4,
+      "NonBSR50": 44.26,
+      "num_gt_total": 76040,
+      "num_bs_gt": 27822,
+      "AP50_pier": 33.19,
+      "AP50_buoy": 18.0,
+      "AP50_sailor": 2.48,
+      "AP50_ship": 79.49,
+      "AP50_boat": 21.99,
+      "AP50_vessel": 38.57,
+      "AP50_kayak": NaN,
+      "conditions": {
+        "rainy": {
+          "mAP50_95": 15.02,
+          "mAP50": 26.0,
+          "BSR50": 23.44,
+          "num_gt": 46257
+        },
+        "overcast": {
+          "mAP50_95": 3.43,
+          "mAP50": 8.98,
+          "BSR50": 25.57,
+          "num_gt": 10481
+        },
+        "snowy": {
+          "mAP50_95": 31.95,
+          "mAP50": 42.97,
+          "BSR50": 46.22,
+          "num_gt": 527
+        },
+        "dim_night": {
+          "mAP50_95": 7.79,
+          "mAP50": 17.07,
+          "BSR50": 36.76,
+          "num_gt": 30332
+        },
+        "river": {
+          "mAP50_95": 4.11,
+          "mAP50": 12.04,
+          "BSR50": 26.46,
+          "num_gt": 64856
+        }
+      }
+    }
+  }
+}
